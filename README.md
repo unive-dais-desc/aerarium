@@ -201,8 +201,30 @@ After any change to a script, publish a new version of its existing deployment (
 
 The pages load Google Fonts (Barlow, Spectral, IBM Plex Mono), Leaflet 1.9.4 from cdnjs, OpenStreetMap tiles and the DESC logo from `unive.it`; the ISP-CNR logo is embedded in the pages. They set no cookies and use no analytics; the browser stores only the chosen interface language (`localStorage`). The public website publishes the name and email of the contact points (Persone sheet): fill in the emails only with each person's agreement. Creators are never published. The management application records the Google address of whoever inserts or edits a sample.
 
+## Authors
+
+- Marco Roman (https://orcid.org/0000-0003-1289-8236) – concept, software, data curation
+- Sebastiano Vascon (https://orcid.org/0000-0002-7855-1641) – concept, software
+- Alessandro Bicciato (https://orcid.org/0000-0003-4232-3986) - software
+- Giovanna Mazzi – (https://orcid.org/0000-0002-4131-241X) - data curation
+- Eleonora Favaro (https://orcid.org/0009-0001-7495-5788) – data curation
+- Elena Barbaro (https://orcid.org/0000-0003-2639-7475) – data curation
+
+Developed at DESC – Data-centric Environmental Studies Centre, DAIS, University Ca' Foscari of Venice, with the contribution of the Insitute of Polar Sciences of the Italian National Research Council (ISP-CNR) 
+
+## How to cite
+
+Roman, M., Vascon S., Bicciato A., Mazzi G., Favaro E., Barbaro E. (2026). *Aerarium* (version 1.0.0) [Computer software]. University Ca' Foscari of Venice and Insitute of Polar Sciences of the Italian National Research Council 
+
 ## Licence
 
-© 2026 DAIS – Ca’ Foscari University of Venice
+Copyright © 2026 Università Ca' Foscari Venezia
 
-This project is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). The DESC, Ca’ Foscari and ISP-CNR logos, OpenStreetMap data and third-party libraries are not covered by this licence.
+This software is free software, released under the GNU Affero General Public License, version 3 or (at your option) any later version (`AGPL-3.0-or-later`). It comes without any warranty. See the `LICENSE` file for the full text.
+
+The following are not covered by this licence:
+
+- the DESC and Ca' Foscari logos;
+- the ISP-CNR logo;
+- the specimen records of the collection;
+- third-party libraries (Leaflet: BSD-2-Clause; Esri Leaflet and Esri Leaflet Vector: Apache-2.0), map data and map services, which remain under their own terms.
